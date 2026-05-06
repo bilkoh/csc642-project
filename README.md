@@ -1,7 +1,7 @@
 # Project:
 SmartPantry: A Predictive and Cognitive-Optimized Grocery Management App
 
-Demo: (https://bilkoh.github.io/csc642-project/)[https://bilkoh.github.io/csc642-project/])
+Demo: (https://bilkoh.github.io/csc642-project/)
 
 ## Group Number: 7
 
